@@ -9,7 +9,7 @@ function UserDetailsPage() {
   console.log(params)
 
   let foundUser = allUsers.find((eachUser) => {
-    return eachUser.name === params.username
+    return eachUser.id === params.userId
   })
   // how can I get the name in the URL so we can find it inside the json?
 

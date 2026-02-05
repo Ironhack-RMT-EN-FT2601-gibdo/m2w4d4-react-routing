@@ -36,6 +36,8 @@ function App() {
         <Link to="/all-users">See all our users!</Link>
       </nav>
 
+      <hr />
+
 
       <Routes>
 
@@ -45,7 +47,7 @@ function App() {
         <Route path="/location/outside" element={ <LocationExtraPage /> }/>
         <Route path="/profile" element={ <Profile userProfile={userProfile}/> }/>
         <Route path="/all-users" element={ <AllUsersPage /> }/>
-        <Route path="/user-details/:username" element={ <UserDetailsPage /> }/>
+        <Route path="/user-details/:userId" element={ <UserDetailsPage /> }/>
 
         {/* error pages */}
         <Route path="*" element={ <NotFound /> }/>

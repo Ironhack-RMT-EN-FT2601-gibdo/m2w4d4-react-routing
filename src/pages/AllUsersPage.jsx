@@ -11,11 +11,12 @@ function AllUsersPage() {
       
       <h3>These are all of our users</h3>
 
+
       <div>
         {allUsers.map((eachUser) => {
           return (
             <p>
-              <Link to={`/user-details/${eachUser.name}`}>{eachUser.name}</Link>
+              <Link to={`/user-details/${eachUser.id}`}>{eachUser.name}</Link>
             </p>
           )
         })}

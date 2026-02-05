@@ -7,7 +7,8 @@
   { "name": "jose", "location": "valencia", "course": "data", "id": "6666" },
   { "name": "sara", "location": "granada", "course": "web", "id": "7777" },
   { "name": "pablo", "location": "córdoba", "course": "web", "id": "8888" },
-  { "name": "jonathan", "location": "alicante", "course": "ux", "id": "9999" }
+  { "name": "jonathan", "location": "alicante", "course": "ux", "id": "9999" },
+  { "name": "alejandra", "location": "madrid", "course": "web", "id": "1515" }
 ]
 
 
