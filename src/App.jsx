@@ -8,6 +8,7 @@ import {Routes, Route, Link} from "react-router-dom"
 import Profile from "./pages/Profile"
 import { useState } from "react"
 import AllUsersPage from "./pages/AllUsersPage"
+import UserDetailsPage from "./pages/UserDetailsPage"
 
 function App() {
 
@@ -44,6 +45,7 @@ function App() {
         <Route path="/location/outside" element={ <LocationExtraPage /> }/>
         <Route path="/profile" element={ <Profile userProfile={userProfile}/> }/>
         <Route path="/all-users" element={ <AllUsersPage /> }/>
+        <Route path="/user-details/:username" element={ <UserDetailsPage /> }/>
 
         {/* error pages */}
         <Route path="*" element={ <NotFound /> }/>

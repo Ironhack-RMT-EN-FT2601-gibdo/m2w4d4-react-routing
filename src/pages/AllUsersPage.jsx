@@ -1,4 +1,5 @@
 import allUsers from "../data/users.json"
+import { Link } from "react-router-dom"
 
 function AllUsersPage() {
 
@@ -10,13 +11,15 @@ function AllUsersPage() {
       
       <h3>These are all of our users</h3>
 
-      <ul>
+      <div>
         {allUsers.map((eachUser) => {
           return (
-            <li key={eachUser.id}>{eachUser.name}</li>
+            <p>
+              <Link to={`/user-details/${eachUser.name}`}>{eachUser.name}</Link>
+            </p>
           )
         })}
-      </ul>
+      </div>
 
     </div>
   )
